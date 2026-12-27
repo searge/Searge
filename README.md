@@ -55,11 +55,15 @@ if __name__ == "__main__":
 
 ![Visitors](https://komarev.com/ghpvc/?username=searge&label=Profile%20views&color=0e75b6&style=flat) 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C389%20hrs%2043%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-733%20hrs%2047%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2533 commits        ███████░░░░░░░░░░░░░░░░░░   26.96 % 
-🌆 Daytime                3959 commits        ███████████░░░░░░░░░░░░░░   42.14 % 
+🌞 Morning                2535 commits        ███████░░░░░░░░░░░░░░░░░░   26.98 % 
+🌆 Daytime                3959 commits        ███████████░░░░░░░░░░░░░░   42.13 % 
 🌃 Evening                2548 commits        ███████░░░░░░░░░░░░░░░░░░   27.12 % 
 🌙 Night                  355 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
 ```
@@ -86,30 +90,8 @@ Zsh                      54 mins             ██░░░░░░░░░�
 Mac                      11 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
-🤖 **AI Coding This Week** 
 
-```text
-⏱ AI Coding Time: 5 hrs 41 mins (51.35%)
-
-✍️ 155 lines written by AI, 17 lines written by hand (90.12% AI-written)
-
-🔤 1,376,697 Input Tokens, 276,078 Output Tokens
-
-💵 $78.11 Estimated AI Cost This Week
-
-🧠 8 AI Sessions, 61 AI Prompts
-
-GPT                      158 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 90.12% of written lines came from AI
-📄 Detailed Prompter — average 552 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 10.73% of changed lines were hand-edited
-```
-
-
- Last Updated on 27/12/2026 05:58:41 UTC
+ Last Updated on 27/12/2026 06:15:43 UTC
 <!--END_SECTION:waka-->
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,21&height=82&section=footer)
